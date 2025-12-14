@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LeaderSim AI - Decision Input</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom range slider styling for Webkit/Blink */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #135bec;
+            cursor: pointer;
+            margin-top: -8px; /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
+            box-shadow: 0 0 0 4px rgba(19, 91, 236, 0.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #334155;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-[#101622] px-6 lg:px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">LeaderSim AI</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Dashboard</a>
+<a class="text-primary text-sm font-medium leading-normal" href="#">Scenarios</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">History</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Profile</a>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-slate-200 dark:border-slate-700" data-alt="User profile avatar showing a professional headshot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDTJ5Wj25LwzkjofsaMfO-qsGMDspCMqxwUmfE-Ziu_WYeCc1xPO2aUuhxoQFIyxTZJemNenrnkEUAKBfdXDQnVkeQuFpUHrARtJZNoxIHGoS7MSnw11ixpIzSlUnNbUpHZmGw-nrl5zddzr9YiyWEvaIBU7pxPW7UVFzOpICkV_JYZYg_J6wOvfi05nhcvTc3-M1P3stqaZC7pm-pGqZbsvtQ2vx2BE3byYYW8PlR1mQIfM3lQhXb7pTivFWG9ilPsZcqObwaAOCI");'></div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex justify-center py-8 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[800px] w-full flex-1 gap-8">
+<!-- Page Heading -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2 mb-2">
+<span class="flex items-center justify-center size-6 rounded-full bg-primary/20 text-primary text-xs font-bold">3</span>
+<span class="text-xs font-medium text-primary uppercase tracking-wider">Phase: Execution</span>
+</div>
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Formulate Your Strategy</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg font-normal leading-normal">
+                    Based on the scenario and advisor feedback, define your final course of action below.
+                </p>
+</div>
+<!-- Accordion: Scenario Recap -->
+<div class="flex flex-col gap-3">
+<details class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#151a25] px-5 py-3 group shadow-sm">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">article</span>
+<p class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Scenario Context Recap</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-2 pb-4 border-t border-slate-100 dark:border-slate-700 mt-2">
+<p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                            You are the CEO of a mid-sized tech firm facing a hostile takeover bid from a larger competitor, OmniCorp. Your AI advisors have analyzed the financial and cultural impacts. 
+                            <br/><br/>
+<strong>Key Constraints:</strong> The board requires a decision within 24 hours. Employee morale is currently volatile. Cash reserves are moderate but insufficient for a long "poison pill" defense without external funding.
+                        </p>
+</div>
+</details>
+</div>
+<!-- Chips: AI Insights -->
+<div class="flex flex-col gap-3">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-500 pl-1">Advisor Intel</p>
+<div class="flex gap-3 flex-wrap">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full border border-red-500/30 bg-red-500/10 px-4">
+<span class="material-symbols-outlined text-red-500 text-[18px]">warning</span>
+<p class="text-red-500 text-xs font-bold leading-normal">Risk: High</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full border border-green-500/30 bg-green-500/10 px-4">
+<span class="material-symbols-outlined text-green-500 text-[18px]">check_circle</span>
+<p class="text-green-500 text-xs font-bold leading-normal">Agent Alpha: Approve</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full border border-yellow-500/30 bg-yellow-500/10 px-4">
+<span class="material-symbols-outlined text-yellow-500 text-[18px]">handshake</span>
+<p class="text-yellow-500 text-xs font-bold leading-normal">Agent Beta: Negotiate</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-[18px]">trending_up</span>
+<p class="text-slate-700 dark:text-slate-300 text-xs font-medium leading-normal">Market: Volatile</p>
+</div>
+</div>
+</div>
+<!-- Decision Input Field -->
+<div class="flex flex-col gap-2 relative group/input">
+<div class="flex justify-between items-end pb-2">
+<label class="text-slate-900 dark:text-white text-lg font-bold" for="decision-text">Decision Rationale</label>
+<span class="text-xs text-green-500 font-medium flex items-center gap-1 opacity-0 transition-opacity duration-500" id="autosave-indicator">
+<span class="material-symbols-outlined text-[14px]">cloud_done</span> Draft saved
+                    </span>
+</div>
+<div class="relative w-full">
+<textarea class="form-input w-full resize-none rounded-xl text-slate-900 dark:text-white border-0 bg-slate-100 dark:bg-[#151a25] ring-1 ring-slate-200 dark:ring-slate-700 focus:ring-2 focus:ring-primary focus:bg-white dark:focus:bg-[#1c2230] min-h-[300px] p-6 text-base font-normal leading-relaxed placeholder:text-slate-400 dark:placeholder:text-slate-600 transition-all shadow-inner" id="decision-text" oninput="document.getElementById('autosave-indicator').classList.remove('opacity-0')" placeholder="Detail your decision here. Be specific about resource allocation and risk mitigation..."></textarea>
+<div class="absolute bottom-4 right-4 text-xs text-slate-400 font-medium bg-slate-100/80 dark:bg-[#151a25]/80 px-2 py-1 rounded">
+                        0 / 2000 chars
+                    </div>
+</div>
+<p class="text-slate-500 text-sm mt-1">Provide a clear, strategic directive. The AI Judge evaluates clarity, foresight, and alignment with company values.</p>
+</div>
+<!-- Confidence Slider -->
+<div class="flex flex-col gap-4 py-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-[#0c1018] px-6">
+<div class="flex justify-between items-center">
+<label class="text-slate-900 dark:text-white text-base font-bold">Confidence Level</label>
+<span class="text-primary font-bold text-xl">85%</span>
+</div>
+<div class="relative w-full h-6 flex items-center">
+<input class="w-full bg-transparent appearance-none z-20 focus:outline-none" max="100" min="0" type="range" value="85"/>
+<div class="absolute top-1/2 left-0 w-full h-1 bg-slate-300 dark:bg-slate-700 rounded -translate-y-1/2 z-10"></div>
+<div class="absolute top-1/2 left-0 w-[85%] h-1 bg-primary rounded -translate-y-1/2 z-10"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Rate how confident you are in this strategy's success probability.</p>
+</div>
+<!-- Action Footer -->
+<div class="flex flex-col items-center gap-6 mt-4 pb-12">
+<div class="flex gap-4 w-full sm:w-auto">
+<button class="flex-1 sm:flex-none px-6 py-4 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        Back to Analysis
+                    </button>
+<button class="flex-1 sm:flex-none bg-primary hover:bg-blue-600 text-white px-12 py-4 rounded-lg font-bold text-lg shadow-lg shadow-blue-900/20 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+<span>Finalize Decision</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<p class="text-slate-400 dark:text-slate-500 text-xs text-center max-w-md">
+                    By clicking "Finalize Decision", your strategy will be submitted to the AI Judge for final evaluation. This action cannot be undone.
+                </p>
+</div>
+</div>
+</main>
+</body></html>

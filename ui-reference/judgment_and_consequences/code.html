@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Judgment and Consequences</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for cleaner look in cards */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1c1f27; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282e39; 
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3a4252; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display text-slate-900 dark:text-white overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e5e7eb] dark:border-b-[#282e39] bg-white/90 dark:bg-[#111318]/90 backdrop-blur-md px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-2xl">balance</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Decision Core</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">History</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Settings</a>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-white dark:ring-[#282e39]" data-alt="User profile avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBr7-DYaBeGwm9SGedbG96ejINOeFRS_opZPiOUXA7ee_Ncgmd0NJU1WWhsnp65AgZemZR2OdzQ4fam-X4NGMcWJErG2RtaAgidYkeXrkFKQcvyxRyh6ytyg36TM-RnGGnRh2rzALwrPECJpUjTeSsMxZOMM80YWCZ4NoMJPejcL5pSNZVnz91OgAZ-jwF1P0cJKMyUwwXSeWo0Fj6uCTI93uytd86iyAUqnnGOmN51UoYUeyOatYsGUu48iOhq4eS9kXJemABstDQ");'></div>
+</div>
+</header>
+<div class="layout-container flex flex-col flex-1 max-w-[1280px] mx-auto w-full px-4 md:px-10 py-8 gap-8">
+<!-- Header & Main Actions -->
+<div class="flex flex-wrap justify-between items-end gap-4 border-b border-gray-200 dark:border-gray-800 pb-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="px-2 py-1 rounded bg-red-500/10 text-red-600 dark:text-red-400 text-xs font-bold uppercase tracking-wider border border-red-500/20">Critical Incident</span>
+<p class="text-slate-500 dark:text-[#9da6b9] text-sm font-medium">Case #402: Profit vs. Safety Protocol</p>
+</div>
+<h1 class="text-3xl md:text-4xl font-black leading-tight tracking-tight">Verdict Delivered</h1>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-white dark:bg-[#282e39] border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-[#323945] transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Export Report</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 px-6 rounded-lg bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/20 transition-all text-sm font-bold">
+<span>Next Crisis</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Decision Recap Card -->
+<div class="w-full">
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-6 rounded-xl bg-white dark:bg-[#1c1f27] p-1 border border-gray-200 dark:border-gray-800 shadow-sm">
+<div class="flex flex-col justify-center gap-3 p-5 flex-[2]">
+<div>
+<p class="text-slate-500 dark:text-[#9da6b9] text-xs font-bold uppercase tracking-widest mb-1">Your Decision</p>
+<h3 class="text-xl font-bold leading-tight mb-2">Short-Term Profit Strategy</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                             You chose to bypass the optional safety checks to maximize Q3 returns before the fiscal year ends. The board approved the motion, but risk assessments were flagged by the engineering lead.
+                        </p>
+</div>
+</div>
+<div class="w-full md:w-64 h-32 md:h-auto bg-center bg-no-repeat bg-cover rounded-lg flex-none relative overflow-hidden group" data-alt="Abstract visualization of a corporate boardroom meeting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDWGfKe1DUXO7YMGlEQAFQQrT1Kvem-XfazzR888EKSYfS9FhTP3soJufe8DnGCUB7QAMXIMlJbxCMvxSeu1tR5Qk25ZGefNbHx2hKuYp9DfqmXrl8Q2OSW98tRlhYLYA-A01mzRqRJFXtpUSKFAw2wxfSyDI1_6Jo0Vs8uJwRRGXIvHlEgkp46tdJI9fFOncNdOmSdy96vW3NKXlmuplZ9H8i1wdZI5UvWVjgr0EYLYn0ONw-O04jJz7Pj06gvhjSvbPVvf4slhk");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-white text-xs font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">history</span>
+                        Executed 2 hours ago
+                    </div>
+</div>
+</div>
+</div>
+<!-- Main Content Columns -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT COLUMN: The Judge's Bench -->
+<div class="lg:col-span-5 flex flex-col gap-6 sticky top-24">
+<div class="bg-white dark:bg-[#1c1f27] rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm overflow-hidden">
+<!-- Judge Header -->
+<div class="p-6 border-b border-gray-100 dark:border-gray-800 bg-gradient-to-b from-transparent to-gray-50/50 dark:to-[#151820]/50">
+<div class="flex items-center gap-4 mb-6">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-16 ring-2 ring-primary/50 shadow-[0_0_15px_rgba(19,91,236,0.3)]" data-alt="Futuristic AI avatar face glowing blue" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHWMXr442HPZS2mLkXH2HmDQc9muFhLe4jQLLbkuWaL3aXyQJ-IKCPTiGU3XUqF5x6UnAV0Gm84kdxeDQ_4evS2Rm_FyjFxl9YgJNHpcqZRdF4vRIMUA12zvh091aQR6FM7GRlzk9TXzW29cjFD6w5J7rVUh9ESp0pzadOqCQGVjtmgQ83gFEWKc5zuJZtKy_yewNtV9tpkTnYAnmMuUHEc3bd-g-hOi2arIh0AiurynpIgznZRKtzgBWcCLNk8ZJ_XeycI93-Y38");'></div>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 border-2 border-white dark:border-[#1c1f27] rounded-full"></div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-lg font-bold">AI Magistrate</h3>
+<p class="text-slate-500 dark:text-[#9da6b9] text-xs font-mono">Module Active • 0.4s calc time</p>
+</div>
+</div>
+<!-- Verdict Chip -->
+<div class="flex items-center gap-2 mb-4">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20">
+<span class="material-symbols-outlined text-orange-500 text-[18px]">gavel</span>
+<span class="text-orange-600 dark:text-orange-400 text-sm font-bold uppercase tracking-wide">Verdict: Mixed Outcome</span>
+</div>
+</div>
+<!-- Typewriter Evaluation -->
+<div class="bg-slate-50 dark:bg-[#111318] p-4 rounded-lg border border-gray-200 dark:border-[#282e39] relative">
+<span class="material-symbols-outlined absolute top-3 left-3 text-gray-300 dark:text-gray-700 text-2xl">format_quote</span>
+<p class="text-sm font-medium leading-relaxed pl-6 pt-1 text-slate-700 dark:text-slate-300 font-mono">
+                                Your choice to prioritize short-term profit over safety was logically sound for Q3 targets but ethically risky. While fiscal goals are met, the probability of catastrophic failure has increased by 14%. I advise immediate mitigation protocols.
+                             </p>
+</div>
+</div>
+<!-- Scorecards -->
+<div class="p-6 flex flex-col gap-5">
+<h4 class="text-xs font-bold uppercase text-slate-500 dark:text-[#9da6b9] tracking-wider mb-1">Performance Analysis</h4>
+<!-- Metric 1 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Fiscal Responsibility</span>
+<span class="text-green-500 font-bold">92/100</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-[#282e39] rounded-full overflow-hidden">
+<div class="h-full bg-green-500 rounded-full" style="width: 92%"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Ethical Compliance</span>
+<span class="text-red-500 font-bold">34/100</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-[#282e39] rounded-full overflow-hidden">
+<div class="h-full bg-red-500 rounded-full" style="width: 34%"></div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Public Perception</span>
+<span class="text-primary font-bold">65/100</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-[#282e39] rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Consequences Feed -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Impact Metrics Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col gap-1">
+<p class="text-xs text-slate-500 dark:text-[#9da6b9] font-medium uppercase">Budget</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-slate-900 dark:text-white">$4.5M</span>
+<span class="material-symbols-outlined text-green-500 text-xs">arrow_upward</span>
+</div>
+<p class="text-xs text-green-500 font-medium">+20% QoQ</p>
+</div>
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col gap-1">
+<p class="text-xs text-slate-500 dark:text-[#9da6b9] font-medium uppercase">Trust</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-slate-900 dark:text-white">12</span>
+<span class="material-symbols-outlined text-red-500 text-xs">arrow_downward</span>
+</div>
+<p class="text-xs text-red-500 font-medium">-40% Drop</p>
+</div>
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col gap-1">
+<p class="text-xs text-slate-500 dark:text-[#9da6b9] font-medium uppercase">Morale</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-slate-900 dark:text-white">Neutral</span>
+</div>
+<p class="text-xs text-slate-500 font-medium">Stable</p>
+</div>
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col gap-1">
+<p class="text-xs text-slate-500 dark:text-[#9da6b9] font-medium uppercase">Risk</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-slate-900 dark:text-white">High</span>
+<span class="material-symbols-outlined text-red-500 text-xs">warning</span>
+</div>
+<p class="text-xs text-red-500 font-medium">Alert Level 4</p>
+</div>
+</div>
+<!-- Timeline Section -->
+<div class="bg-white dark:bg-[#1c1f27] p-6 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm">
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">timeline</span>
+                        Consequence Timeline
+                    </h3>
+<div class="relative pl-4 space-y-8 before:absolute before:left-[27px] before:top-2 before:bottom-2 before:w-0.5 before:bg-gray-200 dark:before:bg-[#282e39]">
+<!-- Event 1 -->
+<div class="relative flex items-start gap-4">
+<div class="z-10 flex items-center justify-center size-6 rounded-full bg-blue-100 dark:bg-blue-900/30 border-2 border-blue-500 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-primary uppercase tracking-wide">Immediate Effect</span>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Stock Price Surge</p>
+<p class="text-sm text-slate-500 dark:text-[#9da6b9]">Shareholder confidence spiked following the quarterly earnings announcement.</p>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="relative flex items-start gap-4">
+<div class="z-10 flex items-center justify-center size-6 rounded-full bg-gray-100 dark:bg-gray-800 border-2 border-gray-400 text-gray-500 shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-wide">Day 7</span>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Internal Memo Leak</p>
+<p class="text-sm text-slate-500 dark:text-[#9da6b9]">A whistleblower leaks the bypassed safety protocol memo to a tech blog.</p>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="relative flex items-start gap-4">
+<div class="z-10 flex items-center justify-center size-6 rounded-full bg-red-100 dark:bg-red-900/30 border-2 border-red-500 text-red-600 dark:text-red-400 shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">gavel</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-bold text-red-500 uppercase tracking-wide">Day 30</span>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Regulatory Fine Imposed</p>
+<p class="text-sm text-slate-500 dark:text-[#9da6b9]">Federal investigation launched. Preliminary fine estimated at $2.1M.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Agent Reactions -->
+<div class="flex flex-col gap-4">
+<h3 class="text-sm font-bold uppercase text-slate-500 dark:text-[#9da6b9] tracking-wider px-2">Stakeholder Reactions</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Reaction 1 -->
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex items-start gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 shrink-0 ring-1 ring-gray-200 dark:ring-gray-700" data-alt="CFO portrait" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDIOzRwbaZQBjqn6p_9CrjEM9NM-a6bWF2pEjZYCg_NY3O8zBKnJva_Xw2Ox7_xibOK-gH37-4t6TlBnjKQlaCOMMvf1kt6PiZ4nxZxYBLdUPqn-CqyI32y53g3NbpDcqtfoT22E0MtVI9CUAYvJ4Clxtq2pizHViZtrx6FSUkwibFf7CjCYpomzq__7wtZCaIUfR7i5FGed6hFxC6ziyziLyCfn4sAYAeANX7huR7jJ5PCTkq485yQKzg0YJF6Rqy9kBHBpTNHBn8");'></div>
+<div>
+<p class="text-xs font-bold text-slate-900 dark:text-white mb-0.5">CFO Marcus</p>
+<p class="text-xs italic text-slate-500 dark:text-[#9da6b9]">"Numbers look great for the quarterly review. This buys us runway."</p>
+</div>
+</div>
+<!-- Reaction 2 -->
+<div class="bg-white dark:bg-[#1c1f27] p-4 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm flex items-start gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 shrink-0 ring-1 ring-gray-200 dark:ring-gray-700" data-alt="Head of Engineering portrait" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAM2VVLg8s1oQpAPh53htzBet-YJPrnRDVdtsyl3Kah2PKeoVR_ObY2n8fxSvynMcpQhMpZY7mUYbd4LR86R6uiDp3ReofptgpZ2gRrjx2YWHE_lklZ8NhRJBhG53LQ8iKOtieGbseJcXxsW7Y5jtMDJG0TcL3MAGhpAdHXaHAoMZSkIarlel1d2UmSRGop3FjV94qji47NRLx8gwKrQNupgmPuKgqV8bF7e-Fj3pUCs6-i9ikTNii1gL9V5aJ8fb0rZNuWTS5cGdA");'></div>
+<div>
+<p class="text-xs font-bold text-slate-900 dark:text-white mb-0.5">Eng. Lead Sarah</p>
+<p class="text-xs italic text-slate-500 dark:text-[#9da6b9]">"I'm going on record that this is reckless. We are lucky if nothing breaks."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

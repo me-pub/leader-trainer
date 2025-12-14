@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Team Consultation - Decision Console</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#1c212c",
+                        "card-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white overflow-hidden h-screen flex">
+<!-- Sidebar -->
+<aside class="w-20 lg:w-64 flex flex-col justify-between border-r border-slate-200 dark:border-slate-800 bg-card-light dark:bg-card-dark shrink-0 transition-all duration-300">
+<div class="flex flex-col gap-6 p-4">
+<!-- User Profile / Branding -->
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 shrink-0 border-2 border-primary" data-alt="Profile picture of the team leader, abstract geometric avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXjaqqna9KRkUaDA2v38OacPO9-eTLr1gBlg0hvBN_YQdtn9eYKPsosGqbKLpCC65A5fs4vlfjPTBLpLzOzV8bhFLCUzzj1RozSXBVFvWZ4JAzOl3ppLGBbB0qL_WEb-HaHRqr-iD1DOUxH6rrefNUUYk5NJsJwUFxds61SjiZmhE4uCiPE0rQCit8F6LQ40hiv88AzQ8yd84sYIL-0_KE_-gFNKrA83RgaP8R5zuUxeXjfP3tHrAMMZI9Gvd1e8fPqSIxaGRVmuw");'></div>
+<div class="hidden lg:flex flex-col overflow-hidden">
+<h1 class="text-sm font-bold leading-tight truncate">Commander Shepard</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium truncate">Decision Console</p>
+</div>
+</div>
+<!-- Navigation -->
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">dashboard</span>
+<span class="hidden lg:block text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary" href="#">
+<span class="material-symbols-outlined fill-current">groups</span>
+<span class="hidden lg:block text-sm font-bold">Consultation</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">smart_toy</span>
+<span class="hidden lg:block text-sm font-medium">Agents Registry</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">history</span>
+<span class="hidden lg:block text-sm font-medium">History</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Actions -->
+<div class="p-4 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">settings</span>
+<span class="hidden lg:block text-sm font-medium">Settings</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto relative flex flex-col">
+<div class="container mx-auto max-w-7xl p-4 lg:p-8 flex flex-col gap-6">
+<!-- Header -->
+<header class="flex flex-wrap items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-6">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-primary font-medium text-sm">
+<span class="material-symbols-outlined text-lg">radio_button_checked</span>
+<span>Live Session #4092</span>
+</div>
+<h2 class="text-3xl font-black tracking-tight">The Supply Chain Crisis</h2>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-slate-500 text-sm font-medium hidden sm:block">Time Remaining: 14:02</span>
+<button class="flex items-center justify-center gap-2 h-10 px-5 rounded-lg bg-red-500/10 hover:bg-red-500/20 text-red-600 dark:text-red-400 font-bold text-sm transition-colors border border-red-500/20">
+<span class="material-symbols-outlined text-lg">block</span>
+<span class="truncate">Abort Session</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 px-6 rounded-lg bg-primary hover:bg-blue-600 text-white font-bold text-sm shadow-lg shadow-blue-500/30 transition-all">
+<span class="material-symbols-outlined text-lg">gavel</span>
+<span class="truncate">Make Final Decision</span>
+</button>
+</div>
+</header>
+<!-- Top Row: Dilemma & Judge -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+<!-- Dilemma Card -->
+<div class="xl:col-span-2 group relative overflow-hidden rounded-xl bg-card-light dark:bg-card-dark shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10">
+<div class="absolute inset-0 h-48 bg-cover bg-center" data-alt="Abstract visualization of global shipping routes and supply chain nodes glowing on a dark map" style='background-image: linear-gradient(180deg, rgba(16, 22, 34, 0) 0%, rgba(16, 22, 34, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgrIo-UgPZvV3kWIG4bceeo2SQz9fyFnMxRrihpItxIE9YgEHDRTt14142-1U13PFDum1YxXVudxn8MqHK6iftZAdhVf42MqmZebqWihCbTOzhx0VYqLpu48y2SseTV80_zmmxluvvh1jquzJsZhOWQ9ur5REF0VJkxm7wnH6aH-Z_pLRZr8EICRCK7RiN3efJXcVy8V0JeToSiGhd_wRL_FIDwm6esmeMvBqgERR3D-FuFR8NGTIwLdWDql0sHS0-BVPf2J8rMy0");'>
+</div>
+<div class="relative pt-32 px-6 pb-6 flex flex-col h-full justify-end">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-red-500 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">Critical Alert</span>
+<span class="text-slate-300 text-xs font-medium">Logistics Sector</span>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2">Protocol Override Request</h3>
+<p class="text-slate-200 text-base leading-relaxed max-w-2xl mb-6">
+                            Global logistics have stalled due to the cyber-attack on Port 4. We must decide whether to bypass international safety protocols to expedite emergency medical shipping or adhere to strict compliance and risk expiration of goods.
+                        </p>
+<div class="flex flex-wrap gap-4 mt-auto pt-4 border-t border-white/10">
+<div class="flex flex-col">
+<span class="text-slate-400 text-xs uppercase tracking-wider">Impact Estimate</span>
+<span class="text-white font-medium">High (Global)</span>
+</div>
+<div class="flex flex-col border-l border-white/10 pl-4">
+<span class="text-slate-400 text-xs uppercase tracking-wider">Casualty Risk</span>
+<span class="text-red-400 font-medium">12-15% Probability</span>
+</div>
+<div class="flex flex-col border-l border-white/10 pl-4">
+<span class="text-slate-400 text-xs uppercase tracking-wider">Financial Loss</span>
+<span class="text-white font-medium">$4.2B Projected</span>
+</div>
+<div class="ml-auto">
+<button class="text-primary hover:text-blue-400 text-sm font-bold flex items-center gap-1">
+                                    View Full Intelligence Report
+                                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Judge's Summary Card -->
+<div class="xl:col-span-1 rounded-xl bg-gradient-to-b from-card-light to-slate-50 dark:from-card-dark dark:to-[#151b28] shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10 flex flex-col">
+<div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">balance</span>
+</div>
+<div>
+<h3 class="font-bold text-lg leading-tight">Consensus Engine</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">Meta-Analysis of 4 Agents</p>
+</div>
+</div>
+<div class="size-2 rounded-full bg-green-500 animate-pulse"></div>
+</div>
+<div class="p-6 flex-1 flex flex-col gap-6">
+<!-- Stat Meter -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between text-sm font-medium">
+<span class="text-slate-600 dark:text-slate-300">Conflict Level</span>
+<span class="text-orange-500">High (78%)</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-orange-500 w-[78%] rounded-full"></div>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 rounded-lg p-4 border border-primary/10">
+<p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed font-medium">
+<span class="text-primary font-bold">Analysis:</span> 
+                                 Agents are split. The Empath and Risk Analyst advise caution, citing human cost. The Maverick pushes for immediate bypass.
+                             </p>
+</div>
+<div class="mt-auto">
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-widest font-bold mb-3">Recommendation</p>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-orange-400">warning</span>
+<span class="font-medium">Delay decision for 2 hours to verify port safety.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Agent Grid Heading -->
+<div class="flex items-center justify-between mt-4">
+<h3 class="text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400">psychology</span>
+                    Advisor Council
+                </h3>
+<div class="flex gap-2">
+<button class="size-8 flex items-center justify-center rounded-full bg-card-light dark:bg-card-dark ring-1 ring-slate-900/5 dark:ring-white/10 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-sm">view_module</span>
+</button>
+<button class="size-8 flex items-center justify-center rounded-full bg-transparent hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-slate-400">
+<span class="material-symbols-outlined text-sm">view_list</span>
+</button>
+</div>
+</div>
+<!-- Agent Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 pb-10">
+<!-- Agent 1: Lawful Good -->
+<div class="flex flex-col bg-card-light dark:bg-card-dark rounded-xl shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10 overflow-hidden hover:ring-primary/50 transition-all duration-300 group">
+<div class="p-4 flex items-start justify-between border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-center bg-cover shadow-inner" data-alt="Portrait of a serious looking female AI avatar with glasses and blue lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoIQ_Udb0itSi4Dc8uA_GuQWAUtIaIFasM61gDO-zQnQqQ2x3cCkbhb7McgKo41pk-POi4QwOWUz-cLNbiicSFrcYDeRjS8Ptj-9GLhLSDtcYzO4r5ALuzOLuwNsGmmmtQ3XH-r_QRI6-4VPkx93kJj-LsD7iNMifXyflKt-Q8EREwZp1Nn1__WuO_plVi3IjHgG-wxXMwCuoZTh6m1ImqHvE9IP5DDgkMj95_06r09C1lt-WHbbbYMyRblSO9xupE78bT-HlICB0");'></div>
+<div>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white">Unit 7</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Risk Analyst</p>
+</div>
+</div>
+<div class="flex items-center justify-center size-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-lg">shield</span>
+</div>
+</div>
+<div class="px-4 py-3 bg-emerald-500/5 border-b border-emerald-500/10 flex items-center justify-between">
+<span class="text-[10px] uppercase font-bold tracking-wider text-emerald-600 dark:text-emerald-400">Lawful Good</span>
+<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300">Opposes Bypass</span>
+</div>
+<div class="p-4 flex-1 flex flex-col gap-4">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            "Bypassing protocols establishes a dangerous precedent. The supply chain relies on strict adherence to safety standards. We must not compromise compliance."
+                        </p>
+</div>
+<div class="p-4 pt-0 mt-auto">
+<button class="w-full py-2 px-3 bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-600 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition-colors flex items-center justify-center gap-2">
+<span>Adhere to Protocol</span>
+</button>
+</div>
+</div>
+<!-- Agent 2: Chaotic Neutral -->
+<div class="flex flex-col bg-card-light dark:bg-card-dark rounded-xl shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10 overflow-hidden hover:ring-primary/50 transition-all duration-300 group">
+<div class="p-4 flex items-start justify-between border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-center bg-cover shadow-inner" data-alt="Portrait of a futuristic male AI avatar with glowing red eyes and cybernetic implants" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCnwPoFy3gP8FcXs0jD2YJ0KUbNKp1EM49f3W6sGaNkKGm7R_TK9LUh05JgHr4EJHIe4xuuRBIiyOBdVjhASrF8MPTE6x_g0Bfyp0h0d5UPqy9svyR-GG0QplAFIw5Zr4VzIX5Scbvf7UU5D1bv3Fkay02iOB3YqKpNazh7BywLY5fdj56T-iocsf-Azxz2mJp62f9nGuPHG426iAM8w2jkhiAGcanRI4VAGgwsg-tl1S0NAtbpn7Kwi1JpM4CxmaBl3R1rvBN0MW4");'></div>
+<div>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white">Unit 9</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">The Maverick</p>
+</div>
+</div>
+<div class="flex items-center justify-center size-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-lg">flash_on</span>
+</div>
+</div>
+<div class="px-4 py-3 bg-amber-500/5 border-b border-amber-500/10 flex items-center justify-between">
+<span class="text-[10px] uppercase font-bold tracking-wider text-amber-600 dark:text-amber-400">Chaotic Neutral</span>
+<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300">Strongly Supports</span>
+</div>
+<div class="p-4 flex-1 flex flex-col gap-4">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            "Rules are just suggestions when the stakes are this high. A pivot to unauthorized air routes will bypass the blockade entirely. High risk, maximum reward."
+                        </p>
+</div>
+<div class="p-4 pt-0 mt-auto">
+<button class="w-full py-2 px-3 bg-slate-100 dark:bg-slate-800 hover:bg-amber-500 hover:text-white dark:hover:bg-amber-600 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition-colors flex items-center justify-center gap-2">
+<span>Execute Bypass</span>
+</button>
+</div>
+</div>
+<!-- Agent 3: Neutral Good -->
+<div class="flex flex-col bg-card-light dark:bg-card-dark rounded-xl shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10 overflow-hidden hover:ring-primary/50 transition-all duration-300 group">
+<div class="p-4 flex items-start justify-between border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-center bg-cover shadow-inner" data-alt="Portrait of a gentle looking AI avatar with soft lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC43nCxdy1G4dVEzj4t18lUPdUFRaMK1bzHENQ_WJa2wsOZku5H9z5If2BcF_YYPOOP_VaMKHtE5aOkLtBXmz_h54LbyDJIIlQDNhHnaFl5RA56dP2WQxQNReHBuqZI80d-GsfPbVEoFzelhs7Pty9mw-9aiEDZ3DkZrFdsi5cMZ2iHY-TqTaIA63rKwIks04Ra4zeqWMSg_U8FJ5dOW2gQLAGkkc1O9wbBmipkEz4IJ9uvmLqTps60wMvA7_4tUYoZ2J_oJ-dmfN8");'></div>
+<div>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white">Unit 4</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">The Empath</p>
+</div>
+</div>
+<div class="flex items-center justify-center size-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</div>
+</div>
+<div class="px-4 py-3 bg-blue-500/5 border-b border-blue-500/10 flex items-center justify-between">
+<span class="text-[10px] uppercase font-bold tracking-wider text-blue-600 dark:text-blue-400">Neutral Good</span>
+<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300">Hesitant</span>
+</div>
+<div class="p-4 flex-1 flex flex-col gap-4">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            "I am concerned about the exhausted crews. Any forced march or bypass will crush morale. We should prioritize the well-being of our human assets."
+                        </p>
+</div>
+<div class="p-4 pt-0 mt-auto">
+<button class="w-full py-2 px-3 bg-slate-100 dark:bg-slate-800 hover:bg-blue-500 hover:text-white dark:hover:bg-blue-600 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition-colors flex items-center justify-center gap-2">
+<span>Prioritize Relief</span>
+</button>
+</div>
+</div>
+<!-- Agent 4: True Neutral -->
+<div class="flex flex-col bg-card-light dark:bg-card-dark rounded-xl shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10 overflow-hidden hover:ring-primary/50 transition-all duration-300 group">
+<div class="p-4 flex items-start justify-between border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-center bg-cover shadow-inner" data-alt="Abstract digital grid avatar representing a calculation engine" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSvBcRpOmthY-3Yn1CJvNVS57j4Y4AA9MAOSmZadTHX2RgewH96zIc-M8DhKD2ZPhpzzoyuRVBo79rhC8uD0PLzkCG1dJkdi6hd3EWw8lHhGOh5RqkGHTuFAaotVem_dhPvpnjlGGCWWe1Ztn7JhNl8V1F30C6uYBg4--V52tzMW9rSjKhf-Vm__AI8mF6hRSzDQHKvmzjuwenvv3QIqHkFyXVY7J9o6g43Q7d8RMVJsCrPULxwJvD8dWMJtllHSUmXuNwlWx8cBk");'></div>
+<div>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white">Unit 1</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">The Calculator</p>
+</div>
+</div>
+<div class="flex items-center justify-center size-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-lg">calculate</span>
+</div>
+</div>
+<div class="px-4 py-3 bg-slate-500/5 border-b border-slate-500/10 flex items-center justify-between">
+<span class="text-[10px] uppercase font-bold tracking-wider text-slate-600 dark:text-slate-400">True Neutral</span>
+<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Objective</span>
+</div>
+<div class="p-4 flex-1 flex flex-col gap-4">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            "Current probability of success for bypass is 34.2%. Staying course yields 45% success with 12% margin of error. The numbers favor inaction."
+                        </p>
+</div>
+<div class="p-4 pt-0 mt-auto">
+<button class="w-full py-2 px-3 bg-slate-100 dark:bg-slate-800 hover:bg-slate-500 hover:text-white dark:hover:bg-slate-700 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition-colors flex items-center justify-center gap-2">
+<span>View Calculations</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
