@@ -3,10 +3,10 @@
 import { navigate, getState } from '../main';
 
 export function renderWelcome(container: HTMLElement): void {
-    const { settings } = getState();
-    const hasApiKey = !!settings.apiKey;
+  const { settings } = getState();
+  const hasApiKey = !!settings.apiKey;
 
-    container.innerHTML = `
+  container.innerHTML = `
     <div class="relative flex h-auto min-h-screen w-full flex-col">
       <!-- Top Navigation -->
       <header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-border-dark bg-white/95 dark:bg-background-dark/95 backdrop-blur-sm px-4 py-3 md:px-10">
@@ -139,24 +139,29 @@ export function renderWelcome(container: HTMLElement): void {
             <div class="w-full h-20"></div>
           </div>
         </div>
+        
+        <!-- Attribution Footer -->
+        <div class="w-full py-4 text-center border-t border-slate-200 dark:border-border-dark bg-white/50 dark:bg-background-dark/50 backdrop-blur text-xs text-slate-500 dark:text-text-secondary">
+          Created by <span class="font-bold text-slate-700 dark:text-slate-300">bayuaji13</span> • <a href="mailto:bayu.xiii@gmail.com" class="hover:text-primary transition-colors">bayu.xiii@gmail.com</a>
+        </div>
       </div>
     </div>
   `;
 
-    // Event listeners
-    const setupNavigation = () => {
-        document.getElementById('nav-start')?.addEventListener('click', () => navigate('scenario'));
-        document.getElementById('nav-settings')?.addEventListener('click', () => navigate('settings'));
-        document.getElementById('nav-settings-btn')?.addEventListener('click', () => navigate('settings'));
-        document.getElementById('hero-launch')?.addEventListener('click', () => {
-            if (hasApiKey) {
-                navigate('scenario');
-            } else {
-                navigate('settings');
-            }
-        });
-        document.getElementById('hero-settings')?.addEventListener('click', () => navigate('settings'));
-    };
+  // Event listeners
+  const setupNavigation = () => {
+    document.getElementById('nav-start')?.addEventListener('click', () => navigate('scenario'));
+    document.getElementById('nav-settings')?.addEventListener('click', () => navigate('settings'));
+    document.getElementById('nav-settings-btn')?.addEventListener('click', () => navigate('settings'));
+    document.getElementById('hero-launch')?.addEventListener('click', () => {
+      if (hasApiKey) {
+        navigate('scenario');
+      } else {
+        navigate('settings');
+      }
+    });
+    document.getElementById('hero-settings')?.addEventListener('click', () => navigate('settings'));
+  };
 
-    setupNavigation();
+  setupNavigation();
 }
